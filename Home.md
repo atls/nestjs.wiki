@@ -1,3 +1,3 @@
 Welcome to the nestjs wiki!
 
-- [Packages Research](Packages-Research)
+- [Package List](Package-List)
