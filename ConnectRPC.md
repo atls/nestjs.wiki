@@ -1,3 +1,16 @@
+## Версия примера
+
+Пример ниже относится к опубликованным версиям @atls/nestjs-connectrpc 0.1.1 и
+@atls/nestjs-connectrpc-errors 0.1.3: NestJS 10/11 и ConnectRPC 1.
+
+Переход на NestJS 12, ConnectRPC 2 и Protobuf-ES 2 подготовлен в
+[PR #444](https://github.com/atls/nestjs/pull/444) и ещё не выпущен. Для новой
+версии описания сервисов генерирует protoc-gen-es вместе с типами сообщений;
+при миграции удалите отдельный генератор ConnectRPC и замените импорты из
+каталога connect на импорты из сгенерированных файлов Protobuf.
+
+## Пример для ConnectRPC 1
+
 ```ts
 /* eslint-disable @typescript-eslint/consistent-type-imports */
 
